@@ -1,0 +1,2 @@
+mcp==2.3.0
+mcp-server-time==2026.11.27
